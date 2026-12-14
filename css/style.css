@@ -146,7 +146,9 @@ img { display: block; max-width: 100%; }
 /* Sections */
 .section { padding: 100px 0; scroll-margin-top: 80px; }
 .section--dark {
-  background: var(--bg-dark);
+  background-color: var(--bg-dark);
+  background-image: url('../assets/decor/grid-dark.svg'),
+    radial-gradient(ellipse 75% 55% at 50% 0%, rgba(219, 0, 0, 0.08), transparent 70%);
   color: var(--text-on-dark);
 }
 .section__num {
@@ -183,7 +185,9 @@ img { display: block; max-width: 100%; }
 .hero {
   position: relative;
   padding: 150px 0 90px;
-  background: var(--bg-hero);
+  background-color: var(--bg-hero);
+  background-image: radial-gradient(ellipse 70% 55% at 88% 12%, rgba(219, 0, 0, 0.08), transparent 65%),
+    radial-gradient(ellipse 55% 45% at 5% 95%, rgba(22, 24, 24, 0.05), transparent 70%);
   overflow: hidden;
 }
 .hero__wordmark {
@@ -276,7 +280,7 @@ img { display: block; max-width: 100%; }
   gap: 32px;
 }
 .feature-card {
-  background: transparent;
+  background: linear-gradient(165deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.012));
   border: 1px solid var(--border-dark);
   border-radius: 0;
   padding: 32px 24px;
@@ -286,6 +290,7 @@ img { display: block; max-width: 100%; }
 .feature-card:hover {
   border-color: var(--color-red);
   transform: translateY(-4px);
+  box-shadow: 0 14px 34px rgba(219, 0, 0, 0.16), 0 4px 14px rgba(0, 0, 0, 0.35);
 }
 .feature-card__icon {
   width: 56px;
@@ -309,7 +314,10 @@ img { display: block; max-width: 100%; }
 }
 
 /* Download */
-.download { background: var(--bg-light); }
+.download {
+  background-color: var(--bg-light);
+  background-image: url('../assets/decor/dots-red.svg');
+}
 .download__grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -322,6 +330,7 @@ img { display: block; max-width: 100%; }
   border-radius: 0;
   padding: 28px 16px;
   text-align: center;
+  box-shadow: 0 2px 10px rgba(22, 24, 24, 0.05);
   transition: box-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1), transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), border-color var(--transition);
 }
 .download__card:hover {
@@ -424,12 +433,13 @@ img { display: block; max-width: 100%; }
 }
 .step__card {
   border: 1px solid var(--border-dark);
-  background: rgba(255, 255, 255, 0.02);
+  background: linear-gradient(165deg, rgba(255, 255, 255, 0.045), rgba(255, 255, 255, 0.012));
   padding: 24px;
-  transition: border-color var(--transition);
+  transition: border-color var(--transition), box-shadow var(--transition);
 }
 .step__card:hover {
   border-color: var(--color-red);
+  box-shadow: 0 14px 34px rgba(219, 0, 0, 0.14), 0 4px 14px rgba(0, 0, 0, 0.35);
 }
 .step__body {
   display: flex;
@@ -528,7 +538,8 @@ img { display: block; max-width: 100%; }
 
 /* Footer */
 .footer {
-  background: var(--color-red);
+  background-color: var(--color-red);
+  background-image: radial-gradient(ellipse 60% 120% at 50% 0%, rgba(255, 255, 255, 0.14), transparent 60%);
   color: var(--color-ink);
   padding: 40px 0;
 }
